@@ -1,0 +1,1 @@
+Welcome to the Roblox-scripting-for-next-wave-if-your-making-a-Tower-defense-game wiki! I use only real scripts for Roblox.
